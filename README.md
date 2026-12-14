@@ -1,9 +1,5 @@
 # Fidget Fun
 
-Open index.html to preview the shop. Both index.html and products.html contain the complete shop with embedded images, styling and ordering code.
+Extract the ZIP and upload its contents to the existing GitHub Pages folder, replacing index.html and products.html. Include price-list.html, 404.html and assets. Both shop pages have their own embedded images. The previous poster, dumpling illustration and colour thumbnails are no longer used.
 
-For GitHub Pages, replace the old index.html and products.html in the published folder with these two files. Upload the assets folder alongside them for the individual image files and the direct poster link. The embedded pictures work even without this folder. The old shop.js and style.css are no longer used.
-
-The assets folder includes the eight product pictures, six colour choices, logo and poster. Replacing a PNG alone will not change the embedded copy.
-
-Customers send the order draft from their email app. No payment is taken on the site.
+The dumpling is available in red only. Customers choose a size, colour and name for each name key chain. Their bag opens an order draft to fidget.fun@icloud.com.
