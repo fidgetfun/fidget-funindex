@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap');
+*{box-sizing:border-box}
+:root{--red:#ca251e;--ink:#431a21;--display:Fredoka,'Trebuchet MS',system-ui,sans-serif}
+body{margin:0;background:#fffaf0;color:var(--ink);font:16px/1.5 Arial,sans-serif}
+header,main,footer{width:min(1160px,92%);margin:auto}
+header,footer,nav,.brand,.buy,.heading,.line,button,.button,.choices{display:flex;align-items:center}
+header,footer,.heading,.line,.buy{justify-content:space-between}
+header{height:90px}
+a{color:inherit;text-underline-offset:4px}
+nav{gap:36px;font-weight:bold}
+nav a,.brand,.button{text-decoration:none}
+nav a:hover,.heading a:hover{color:var(--red);text-decoration:underline}
+.brand,footer strong{font:700 31px var(--display);letter-spacing:-1.2px;color:#641c86}
+.brand svg{width:52px;border-radius:30%;margin-right:10px;transform:rotate(-6deg)}
+button,.button{font:600 17px var(--display);background:var(--red);color:white;padding:12px 22px;border:none;border-radius:40px;cursor:pointer;gap:10px;justify-content:center}
+button:hover,.button:hover{filter:brightness(.9)}
+button svg{width:21px;height:21px}
+.open{padding:10px 15px}
+.open b{background:#ffe587;border-radius:30px;min-width:24px;color:var(--ink);font:700 14px/24px Arial}
+.hero{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;background:linear-gradient(115deg,#ffedcf,#ffdab5);border-radius:36px;padding:40px 5% 40px 6%;position:relative}
+.art{width:52%}
+.art svg,.photo svg,.choices svg{display:block;width:100%;height:auto}
+.tag{font:bold 13px Arial;letter-spacing:2px;text-transform:uppercase;color:var(--red)}
+h1,h2,h3,.buy strong{font-family:var(--display);line-height:1.04;margin:0;letter-spacing:-.03em}
+h1{font-size:clamp(42px,5.25vw,70px);margin:12px 0 20px}
+em{font-style:normal;color:var(--red)}
+#choice{margin-left:6px}
+.choices{gap:8px;margin:9px 0 24px}
+.choices button{padding:3px;background:#fff8ea;width:clamp(39px,4.4vw,55px);aspect-ratio:1;border:2px solid transparent;border-radius:15px}
+.choices button[aria-pressed=true]{border-color:var(--red);box-shadow:0 2px 0 var(--red)}
+.choices svg{border-radius:40%}
+.intro .buy{justify-content:flex-start;gap:23px}
+.intro strong{font-size:35px}
+.intro .buy button{font-size:20px;padding:14px 29px}
+button span{font:normal 24px/1 Arial}
+.heading{padding:42px 0 23px}
+h2{font-size:clamp(30px,3.5vw,46px)}
+.heading a{font-weight:bold;font-size:15px}
+#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;align-items:start}
+article{background:white;border-radius:23px;padding:12px 12px 18px;border:1px solid #efdfca;box-shadow:0 4px 0 #f5e8d7}
+.photo{height:clamp(145px,16vw,202px);display:grid;place-items:center;background:#ffebc7;border-radius:15px;overflow:hidden}
+article:nth-child(2n) .photo{background:#dff0e8}
+article:nth-child(3n) .photo{background:#eae3ff}
+article:nth-child(4n) .photo{background:#ffdfda}
+.photo svg{width:78%;max-width:195px;border-radius:28%;box-shadow:0 5px 0 #6022181a;transform:rotate(-4deg)}
+article:nth-child(even) svg{transform:rotate(4deg);width:62%}
+article:nth-child(3) svg{width:69%}
+h3{font-size:23px;margin:19px 4px}
+article .buy{margin:0 4px}
+article button{padding:10px 14px;font-size:16px;gap:6px}
+article strong{font-size:23px}
+select,input{width:100%;padding:9px;border:1px solid #cfb69e;border-radius:10px;font:16px Arial;color:inherit;margin-bottom:12px;background:#fffaf0}
+#how{margin:50px auto;text-align:center;max-width:630px}
+footer{padding:28px 0;border-top:1px solid #e4cbb2}
+dialog{color:inherit;background:#fffaf0;border:none;border-radius:24px;width:min(500px,94%);padding:28px}
+dialog::backdrop{background:#2b1014ab}
+.close{position:absolute;right:13px;top:13px;width:38px;height:38px;font:26px Arial;padding:0}
+#flyer{padding:0;width:min(94vw,90vh)}
+#flyer img{width:100%;display:block}
+#items{margin-top:24px}
+.line{gap:12px;border-bottom:1px solid #e4cbb2;padding:16px 0}
+.line b{flex:1;overflow-wrap:anywhere}
+.line div{white-space:nowrap}
+.line button{display:inline-block;padding:0;width:30px;height:30px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#notice:not(:empty){pointer-events:none;position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:12px 20px;border-radius:20px;width:max-content;max-width:90%;overflow-wrap:anywhere}
+@media(max-width:1000px){#grid{grid-template-columns:repeat(3,1fr)}.photo{height:180px}.hero{padding:30px 4%}}
+@media(max-width:790px){#grid{grid-template-columns:repeat(2,1fr)}nav{gap:15px}.art{width:46%}.photo{height:205px}}
+@media(max-width:680px){
+header{height:auto;flex-wrap:wrap;padding:14px 0;row-gap:14px}
+.brand{font-size:26px}.brand svg{width:42px}
+nav{order:3;width:100%;justify-content:space-evenly;font-size:15px}
+.hero{flex-direction:column;padding:14px 6px 24px;text-align:center;border-radius:23px}
+.art{width:min(80%,310px)}h1{font-size:clamp(34px,10.6vw,49px);margin:6px 0 12px}h1 br{display:none}em{display:block}
+.choices,.intro .buy{justify-content:center}.choices{gap:5px;margin-bottom:17px}.choices button{width:clamp(38px,12vw,53px)}
+.intro .buy button{padding:12px 20px;font-size:18px}.intro strong{font-size:30px}
+.heading{padding:28px 0 16px}.heading a{font-size:13px}h2{font-size:26px}
+#grid{gap:12px}article{padding:7px 7px 12px;border-radius:18px}.photo{height:37vw}h3{font-size:19px;margin:12px 2px}
+article .buy{flex-direction:column;align-items:stretch;gap:10px;margin:0 2px}article button{font-size:15px;padding:8px 4px}article strong{font-size:20px}
+footer{flex-direction:column;gap:10px}dialog{padding:22px 15px}.line{font-size:14px;gap:6px}
+}
+@media(max-width:365px){.heading{flex-wrap:wrap;gap:8px}select,input{padding:7px 2px;font-size:14px}}
